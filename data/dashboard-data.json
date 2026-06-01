@@ -1,0 +1,2232 @@
+{
+  "summary": {
+    "generatedAt": "2026-06-01T01:20:58.977Z",
+    "startDate": "2025-11-01",
+    "endDate": "2026-06-01",
+    "bbox": "114.25,-8.95,115.75,-8.05",
+    "focusCities": [
+      "Badung",
+      "Kota Denpasar"
+    ],
+    "sources": [
+      "VIIRS_NOAA20_SP",
+      "VIIRS_SNPP_SP",
+      "VIIRS_SNPP_NRT",
+      "VIIRS_NOAA20_NRT",
+      "VIIRS_NOAA21_NRT",
+      "MODIS_NRT"
+    ],
+    "totalBaliHotspots": 69,
+    "totalMatchedHotspots": 49,
+    "totalOutsideBoundary": 20,
+    "totalHotspots": 37,
+    "totalFocusHotspots": 37,
+    "totalVillagesDetected": 8,
+    "highHotspots": 1,
+    "maxFrp": 15.35,
+    "medianDistanceToCenterKm": 0.89,
+    "maxDistanceToCenterKm": 2.63
+  },
+  "ranking": [
+    {
+      "objectId": 92893,
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "count": 29,
+      "high": 0,
+      "frp": 33.05,
+      "latest": {
+        "date": "2026-05-31",
+        "time": "1715"
+      },
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ]
+    },
+    {
+      "objectId": 92779,
+      "village": "Pecatu",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "count": 2,
+      "high": 0,
+      "frp": 5.8,
+      "latest": {
+        "date": "2026-04-17",
+        "time": "0546"
+      },
+      "center": [
+        115.11721250000006,
+        -8.8228625
+      ]
+    },
+    {
+      "objectId": 91962,
+      "village": "Kerobokan Kelod",
+      "district": "Kuta Utara",
+      "city": "Badung",
+      "count": 1,
+      "high": 1,
+      "frp": 11.16,
+      "latest": {
+        "date": "2026-05-10",
+        "time": "0603"
+      },
+      "center": [
+        115.16429210526314,
+        -8.670618421052632
+      ]
+    },
+    {
+      "objectId": 92794,
+      "village": "Pedungan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "count": 1,
+      "high": 0,
+      "frp": 3.49,
+      "latest": {
+        "date": "2026-04-14",
+        "time": "0553"
+      },
+      "center": [
+        115.21057301587301,
+        -8.716679365079363
+      ]
+    },
+    {
+      "objectId": 92742,
+      "village": "Sumerta Kelod",
+      "district": "Denpasar Timur",
+      "city": "Kota Denpasar",
+      "count": 1,
+      "high": 0,
+      "frp": 1.9,
+      "latest": {
+        "date": "2026-04-12",
+        "time": "0540"
+      },
+      "center": [
+        115.23740588235295,
+        -8.662211764705882
+      ]
+    },
+    {
+      "objectId": 92047,
+      "village": "Dauh Puri",
+      "district": "Denpasar Barat",
+      "city": "Kota Denpasar",
+      "count": 1,
+      "high": 0,
+      "frp": 1.5,
+      "latest": {
+        "date": "2026-03-31",
+        "time": "0545"
+      },
+      "center": [
+        115.21656842105263,
+        -8.665178947368423
+      ]
+    },
+    {
+      "objectId": 92881,
+      "village": "Pemecutan Kelod",
+      "district": "Denpasar Barat",
+      "city": "Kota Denpasar",
+      "count": 1,
+      "high": 0,
+      "frp": 1.21,
+      "latest": {
+        "date": "2026-04-28",
+        "time": "0540"
+      },
+      "center": [
+        115.19265208333333,
+        -8.68288125
+      ]
+    },
+    {
+      "objectId": 91981,
+      "village": "Jimbaran",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "count": 1,
+      "high": 0,
+      "frp": 1.01,
+      "latest": {
+        "date": "2026-05-10",
+        "time": "1802"
+      },
+      "center": [
+        115.16423859649124,
+        -8.787277192982458
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "date": "2025-11-16",
+      "time": "1739",
+      "lat": -8.71961,
+      "lon": 115.20107,
+      "frp": 1.4,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.71
+    },
+    {
+      "date": "2025-12-05",
+      "time": "1803",
+      "lat": -8.7193,
+      "lon": 115.20325,
+      "frp": 0.67,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.86
+    },
+    {
+      "date": "2025-12-12",
+      "time": "1753",
+      "lat": -8.72048,
+      "lon": 115.2028,
+      "frp": 0.55,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.91
+    },
+    {
+      "date": "2025-12-12",
+      "time": "1753",
+      "lat": -8.71726,
+      "lon": 115.20185,
+      "frp": 0.25,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.6
+    },
+    {
+      "date": "2026-02-04",
+      "time": "1741",
+      "lat": -8.71985,
+      "lon": 115.20357,
+      "frp": 0.34,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.92
+    },
+    {
+      "date": "2026-03-07",
+      "time": "1739",
+      "lat": -8.72019,
+      "lon": 115.20158,
+      "frp": 0.77,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.8
+    },
+    {
+      "date": "2026-03-23",
+      "time": "1740",
+      "lat": -8.7187,
+      "lon": 115.20348,
+      "frp": 0.58,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.84
+    },
+    {
+      "date": "2026-03-31",
+      "time": "0545",
+      "lat": -8.66197,
+      "lon": 115.2167,
+      "frp": 1.5,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Dauh Puri",
+      "district": "Denpasar Barat",
+      "city": "Kota Denpasar",
+      "objectId": 92047,
+      "center": [
+        115.21656842105263,
+        -8.665178947368423
+      ],
+      "distanceToCenterKm": 0.36
+    },
+    {
+      "date": "2026-04-01",
+      "time": "1741",
+      "lat": -8.71823,
+      "lon": 115.20442,
+      "frp": 2.05,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.9
+    },
+    {
+      "date": "2026-04-12",
+      "time": "1806",
+      "lat": -8.72011,
+      "lon": 115.20135,
+      "frp": 0.96,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.78
+    },
+    {
+      "date": "2026-04-12",
+      "time": "1806",
+      "lat": -8.71995,
+      "lon": 115.20189,
+      "frp": 1.03,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.8
+    },
+    {
+      "date": "2026-04-12",
+      "time": "0540",
+      "lat": -8.66444,
+      "lon": 115.23918,
+      "frp": 1.9,
+      "confidence": "l",
+      "risk": "low",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Sumerta Kelod",
+      "district": "Denpasar Timur",
+      "city": "Kota Denpasar",
+      "objectId": 92742,
+      "center": [
+        115.23740588235295,
+        -8.662211764705882
+      ],
+      "distanceToCenterKm": 0.32
+    },
+    {
+      "date": "2026-04-14",
+      "time": "0553",
+      "lat": -8.72005,
+      "lon": 115.21803,
+      "frp": 3.49,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pedungan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92794,
+      "center": [
+        115.21057301587301,
+        -8.716679365079363
+      ],
+      "distanceToCenterKm": 0.9
+    },
+    {
+      "date": "2026-04-16",
+      "time": "0605",
+      "lat": -8.83376,
+      "lon": 115.13183,
+      "frp": 3.53,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pecatu",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "objectId": 92779,
+      "center": [
+        115.11721250000006,
+        -8.8228625
+      ],
+      "distanceToCenterKm": 2.01
+    },
+    {
+      "date": "2026-04-17",
+      "time": "0546",
+      "lat": -8.83436,
+      "lon": 115.13079,
+      "frp": 2.27,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pecatu",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "objectId": 92779,
+      "center": [
+        115.11721250000006,
+        -8.8228625
+      ],
+      "distanceToCenterKm": 1.96
+    },
+    {
+      "date": "2026-04-19",
+      "time": "1754",
+      "lat": -8.72054,
+      "lon": 115.2017,
+      "frp": 1.02,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.84
+    },
+    {
+      "date": "2026-04-17",
+      "time": "1741",
+      "lat": -8.71964,
+      "lon": 115.20337,
+      "frp": 0.79,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.89
+    },
+    {
+      "date": "2026-04-18",
+      "time": "1722",
+      "lat": -8.71952,
+      "lon": 115.20429,
+      "frp": 1.37,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.96
+    },
+    {
+      "date": "2026-04-19",
+      "time": "1705",
+      "lat": -8.72122,
+      "lon": 115.20252,
+      "frp": 0.97,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.95
+    },
+    {
+      "date": "2026-04-24",
+      "time": "1741",
+      "lat": -8.71945,
+      "lon": 115.20272,
+      "frp": 0.64,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.82
+    },
+    {
+      "date": "2026-04-20",
+      "time": "1734",
+      "lat": -8.71965,
+      "lon": 115.20351,
+      "frp": 0.51,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.9
+    },
+    {
+      "date": "2026-04-24",
+      "time": "1802",
+      "lat": -8.71967,
+      "lon": 115.20389,
+      "frp": 1.42,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.94
+    },
+    {
+      "date": "2026-04-28",
+      "time": "0540",
+      "lat": -8.67867,
+      "lon": 115.19617,
+      "frp": 1.21,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemecutan Kelod",
+      "district": "Denpasar Barat",
+      "city": "Kota Denpasar",
+      "objectId": 92881,
+      "center": [
+        115.19265208333333,
+        -8.68288125
+      ],
+      "distanceToCenterKm": 0.61
+    },
+    {
+      "date": "2026-05-10",
+      "time": "1802",
+      "lat": -8.79077,
+      "lon": 115.17495,
+      "frp": 1.01,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Jimbaran",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "objectId": 91981,
+      "center": [
+        115.16423859649124,
+        -8.787277192982458
+      ],
+      "distanceToCenterKm": 1.24
+    },
+    {
+      "date": "2026-05-10",
+      "time": "0603",
+      "lat": -8.67608,
+      "lon": 115.17277,
+      "frp": 11.16,
+      "confidence": "n",
+      "risk": "high",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Kerobokan Kelod",
+      "district": "Kuta Utara",
+      "city": "Badung",
+      "objectId": 91962,
+      "center": [
+        115.16429210526314,
+        -8.670618421052632
+      ],
+      "distanceToCenterKm": 1.11
+    },
+    {
+      "date": "2026-05-14",
+      "time": "1734",
+      "lat": -8.7186,
+      "lon": 115.2024,
+      "frp": 2.27,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.74
+    },
+    {
+      "date": "2026-05-15",
+      "time": "1747",
+      "lat": -8.72096,
+      "lon": 115.20315,
+      "frp": 1.95,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.98
+    },
+    {
+      "date": "2026-05-15",
+      "time": "1809",
+      "lat": -8.71943,
+      "lon": 115.20351,
+      "frp": 2.89,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.89
+    },
+    {
+      "date": "2026-05-21",
+      "time": "1756",
+      "lat": -8.71954,
+      "lon": 115.20483,
+      "frp": 1.25,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 1.01
+    },
+    {
+      "date": "2026-05-28",
+      "time": "1707",
+      "lat": -8.71829,
+      "lon": 115.20235,
+      "frp": 1.25,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.71
+    },
+    {
+      "date": "2026-05-28",
+      "time": "1724",
+      "lat": -8.71674,
+      "lon": 115.20237,
+      "frp": 2.18,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.63
+    },
+    {
+      "date": "2026-05-29",
+      "time": "1707",
+      "lat": -8.72003,
+      "lon": 115.20438,
+      "frp": 0.97,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 1.01
+    },
+    {
+      "date": "2026-05-29",
+      "time": "1707",
+      "lat": -8.71941,
+      "lon": 115.20099,
+      "frp": 0.69,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.69
+    },
+    {
+      "date": "2026-05-29",
+      "time": "1752",
+      "lat": -8.71804,
+      "lon": 115.20275,
+      "frp": 1.43,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.73
+    },
+    {
+      "date": "2026-05-30",
+      "time": "1826",
+      "lat": -8.72023,
+      "lon": 115.20099,
+      "frp": 0.89,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.77
+    },
+    {
+      "date": "2026-05-30",
+      "time": "1734",
+      "lat": -8.72117,
+      "lon": 115.20383,
+      "frp": 0.79,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 1.04
+    },
+    {
+      "date": "2026-05-31",
+      "time": "1715",
+      "lat": -8.71802,
+      "lon": 115.20116,
+      "frp": 1.17,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.59
+    }
+  ],
+  "auditHotspots": [
+    {
+      "date": "2025-11-16",
+      "time": "1739",
+      "lat": -8.71961,
+      "lon": 115.20107,
+      "frp": 1.4,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.71
+    },
+    {
+      "date": "2025-12-05",
+      "time": "1803",
+      "lat": -8.7193,
+      "lon": 115.20325,
+      "frp": 0.67,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.86
+    },
+    {
+      "date": "2025-12-06",
+      "time": "0520",
+      "lat": -8.55284,
+      "lon": 115.44331,
+      "frp": 2.1,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_other_bali",
+      "village": "Gunaksa",
+      "district": "Dawan",
+      "city": "Klungkung",
+      "objectId": 91943,
+      "center": [
+        115.43467307692306,
+        -8.55064423076923
+      ],
+      "distanceToCenterKm": 0.98
+    },
+    {
+      "date": "2025-12-12",
+      "time": "1753",
+      "lat": -8.72048,
+      "lon": 115.2028,
+      "frp": 0.55,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.91
+    },
+    {
+      "date": "2025-12-12",
+      "time": "1753",
+      "lat": -8.71726,
+      "lon": 115.20185,
+      "frp": 0.25,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.6
+    },
+    {
+      "date": "2025-12-19",
+      "time": "1721",
+      "lat": -8.43584,
+      "lon": 115.37669,
+      "frp": 0.47,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_other_bali",
+      "village": "Jehem",
+      "district": "Tembuku",
+      "city": "Bangli",
+      "objectId": 91972,
+      "center": [
+        115.37302258064516,
+        -8.43495376344086
+      ],
+      "distanceToCenterKm": 0.42
+    },
+    {
+      "date": "2025-12-19",
+      "time": "1721",
+      "lat": -8.43459,
+      "lon": 115.37962,
+      "frp": 0.21,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_other_bali",
+      "village": "Jehem",
+      "district": "Tembuku",
+      "city": "Bangli",
+      "objectId": 91972,
+      "center": [
+        115.37302258064516,
+        -8.43495376344086
+      ],
+      "distanceToCenterKm": 0.73
+    },
+    {
+      "date": "2026-01-01",
+      "time": "1818",
+      "lat": -8.48096,
+      "lon": 115.59447,
+      "frp": 1.23,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_other_bali",
+      "village": "Pertima",
+      "district": "Karangasem",
+      "city": "Karangasem",
+      "objectId": 92716,
+      "center": [
+        115.60017380952384,
+        -8.476090476190475
+      ],
+      "distanceToCenterKm": 0.83
+    },
+    {
+      "date": "2026-01-27",
+      "time": "1741",
+      "lat": -8.43335,
+      "lon": 114.36668,
+      "frp": 1.19,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-01-30",
+      "time": "1734",
+      "lat": -8.43047,
+      "lon": 114.36709,
+      "frp": 1.76,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-01",
+      "time": "1837",
+      "lat": -8.4283,
+      "lon": 114.36414,
+      "frp": 9.98,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-02",
+      "time": "0533",
+      "lat": -8.42961,
+      "lon": 114.36989,
+      "frp": 2.94,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "0514",
+      "lat": -8.43352,
+      "lon": 114.37168,
+      "frp": 2.91,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "0514",
+      "lat": -8.42792,
+      "lon": 114.37095,
+      "frp": 2.91,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "1800",
+      "lat": -8.42961,
+      "lon": 114.36182,
+      "frp": 7.35,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "0634",
+      "lat": -8.42951,
+      "lon": 114.36869,
+      "frp": 2.63,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "0634",
+      "lat": -8.4289,
+      "lon": 114.372,
+      "frp": 4.55,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "1739",
+      "lat": -8.4316,
+      "lon": 114.36481,
+      "frp": 6.39,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-01-30",
+      "time": "0540",
+      "lat": -8.42992,
+      "lon": 114.36738,
+      "frp": 4.55,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-01",
+      "time": "1747",
+      "lat": -8.43104,
+      "lon": 114.36652,
+      "frp": 8.39,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "0603",
+      "lat": -8.431,
+      "lon": 114.36861,
+      "frp": 13.62,
+      "confidence": "n",
+      "risk": "high",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "1711",
+      "lat": -8.43097,
+      "lon": 114.36523,
+      "frp": 4.98,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-03",
+      "time": "1711",
+      "lat": -8.43043,
+      "lon": 114.36227,
+      "frp": 5.79,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-04",
+      "time": "0636",
+      "lat": -8.45356,
+      "lon": 114.4531,
+      "frp": 11.72,
+      "confidence": "n",
+      "risk": "high",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-04",
+      "time": "1741",
+      "lat": -8.80163,
+      "lon": 114.5807,
+      "frp": 2.6,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-04",
+      "time": "1741",
+      "lat": -8.80108,
+      "lon": 114.57722,
+      "frp": 2.6,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-02-04",
+      "time": "1741",
+      "lat": -8.71985,
+      "lon": 115.20357,
+      "frp": 0.34,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.92
+    },
+    {
+      "date": "2026-02-04",
+      "time": "0615",
+      "lat": -8.44332,
+      "lon": 114.43832,
+      "frp": 15.35,
+      "confidence": "n",
+      "risk": "high",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-03-07",
+      "time": "1739",
+      "lat": -8.72019,
+      "lon": 115.20158,
+      "frp": 0.77,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.8
+    },
+    {
+      "date": "2026-03-13",
+      "time": "0553",
+      "lat": -8.36108,
+      "lon": 114.62631,
+      "frp": 5.34,
+      "confidence": "l",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Loloan Timur",
+      "district": "Jembrana",
+      "city": "Jembrana",
+      "objectId": 92156,
+      "center": [
+        114.62473333333334,
+        -8.37625925925926
+      ],
+      "distanceToCenterKm": 1.7
+    },
+    {
+      "date": "2026-03-23",
+      "time": "1740",
+      "lat": -8.7187,
+      "lon": 115.20348,
+      "frp": 0.58,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.84
+    },
+    {
+      "date": "2026-03-31",
+      "time": "0545",
+      "lat": -8.66197,
+      "lon": 115.2167,
+      "frp": 1.5,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_SP",
+      "auditStatus": "matched_focus",
+      "village": "Dauh Puri",
+      "district": "Denpasar Barat",
+      "city": "Kota Denpasar",
+      "objectId": 92047,
+      "center": [
+        115.21656842105263,
+        -8.665178947368423
+      ],
+      "distanceToCenterKm": 0.36
+    },
+    {
+      "date": "2026-04-04",
+      "time": "0610",
+      "lat": -8.21845,
+      "lon": 115.51003,
+      "frp": 6.28,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Tianyar",
+      "district": "Kubu",
+      "city": "Karangasem",
+      "objectId": 93481,
+      "center": [
+        115.48624324324322,
+        -8.220348648648649
+      ],
+      "distanceToCenterKm": 2.63
+    },
+    {
+      "date": "2026-04-01",
+      "time": "1741",
+      "lat": -8.71823,
+      "lon": 115.20442,
+      "frp": 2.05,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.9
+    },
+    {
+      "date": "2026-04-12",
+      "time": "1806",
+      "lat": -8.72011,
+      "lon": 115.20135,
+      "frp": 0.96,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.78
+    },
+    {
+      "date": "2026-04-12",
+      "time": "1806",
+      "lat": -8.71995,
+      "lon": 115.20189,
+      "frp": 1.03,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.8
+    },
+    {
+      "date": "2026-04-12",
+      "time": "0540",
+      "lat": -8.66444,
+      "lon": 115.23918,
+      "frp": 1.9,
+      "confidence": "l",
+      "risk": "low",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Sumerta Kelod",
+      "district": "Denpasar Timur",
+      "city": "Kota Denpasar",
+      "objectId": 92742,
+      "center": [
+        115.23740588235295,
+        -8.662211764705882
+      ],
+      "distanceToCenterKm": 0.32
+    },
+    {
+      "date": "2026-04-14",
+      "time": "0553",
+      "lat": -8.72005,
+      "lon": 115.21803,
+      "frp": 3.49,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pedungan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92794,
+      "center": [
+        115.21057301587301,
+        -8.716679365079363
+      ],
+      "distanceToCenterKm": 0.9
+    },
+    {
+      "date": "2026-04-14",
+      "time": "0553",
+      "lat": -8.54867,
+      "lon": 115.04857,
+      "frp": 2.02,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Tangguntiti",
+      "district": "Selemadeg Timur",
+      "city": "Tabanan",
+      "objectId": 92583,
+      "center": [
+        115.05002749999998,
+        -8.53868
+      ],
+      "distanceToCenterKm": 1.12
+    },
+    {
+      "date": "2026-04-16",
+      "time": "0605",
+      "lat": -8.83376,
+      "lon": 115.13183,
+      "frp": 3.53,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pecatu",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "objectId": 92779,
+      "center": [
+        115.11721250000006,
+        -8.8228625
+      ],
+      "distanceToCenterKm": 2.01
+    },
+    {
+      "date": "2026-04-17",
+      "time": "0546",
+      "lat": -8.83436,
+      "lon": 115.13079,
+      "frp": 2.27,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pecatu",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "objectId": 92779,
+      "center": [
+        115.11721250000006,
+        -8.8228625
+      ],
+      "distanceToCenterKm": 1.96
+    },
+    {
+      "date": "2026-04-19",
+      "time": "1754",
+      "lat": -8.72054,
+      "lon": 115.2017,
+      "frp": 1.02,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.84
+    },
+    {
+      "date": "2026-04-16",
+      "time": "1800",
+      "lat": -8.48482,
+      "lon": 115.321,
+      "frp": 5.19,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Petak",
+      "district": "Gianyar",
+      "city": "Gianyar",
+      "objectId": 92719,
+      "center": [
+        115.32230555555556,
+        -8.47557222222222
+      ],
+      "distanceToCenterKm": 1.04
+    },
+    {
+      "date": "2026-04-17",
+      "time": "1741",
+      "lat": -8.71964,
+      "lon": 115.20337,
+      "frp": 0.79,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.89
+    },
+    {
+      "date": "2026-04-17",
+      "time": "1741",
+      "lat": -8.53398,
+      "lon": 115.14774,
+      "frp": 0.9,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Banjar Anyar",
+      "district": "Kediri",
+      "city": "Tabanan",
+      "objectId": 92253,
+      "center": [
+        115.14252941176468,
+        -8.541617647058823
+      ],
+      "distanceToCenterKm": 1.02
+    },
+    {
+      "date": "2026-04-18",
+      "time": "1722",
+      "lat": -8.71952,
+      "lon": 115.20429,
+      "frp": 1.37,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.96
+    },
+    {
+      "date": "2026-04-19",
+      "time": "1705",
+      "lat": -8.72122,
+      "lon": 115.20252,
+      "frp": 0.97,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.95
+    },
+    {
+      "date": "2026-04-24",
+      "time": "1741",
+      "lat": -8.71945,
+      "lon": 115.20272,
+      "frp": 0.64,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.82
+    },
+    {
+      "date": "2026-04-20",
+      "time": "1734",
+      "lat": -8.71965,
+      "lon": 115.20351,
+      "frp": 0.51,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.9
+    },
+    {
+      "date": "2026-04-24",
+      "time": "1802",
+      "lat": -8.71967,
+      "lon": 115.20389,
+      "frp": 1.42,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.94
+    },
+    {
+      "date": "2026-04-28",
+      "time": "0540",
+      "lat": -8.67867,
+      "lon": 115.19617,
+      "frp": 1.21,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemecutan Kelod",
+      "district": "Denpasar Barat",
+      "city": "Kota Denpasar",
+      "objectId": 92881,
+      "center": [
+        115.19265208333333,
+        -8.68288125
+      ],
+      "distanceToCenterKm": 0.61
+    },
+    {
+      "date": "2026-05-10",
+      "time": "1802",
+      "lat": -8.79077,
+      "lon": 115.17495,
+      "frp": 1.01,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Jimbaran",
+      "district": "Kuta Selatan",
+      "city": "Badung",
+      "objectId": 91981,
+      "center": [
+        115.16423859649124,
+        -8.787277192982458
+      ],
+      "distanceToCenterKm": 1.24
+    },
+    {
+      "date": "2026-05-10",
+      "time": "0603",
+      "lat": -8.67608,
+      "lon": 115.17277,
+      "frp": 11.16,
+      "confidence": "n",
+      "risk": "high",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Kerobokan Kelod",
+      "district": "Kuta Utara",
+      "city": "Badung",
+      "objectId": 91962,
+      "center": [
+        115.16429210526314,
+        -8.670618421052632
+      ],
+      "distanceToCenterKm": 1.11
+    },
+    {
+      "date": "2026-05-14",
+      "time": "1734",
+      "lat": -8.7186,
+      "lon": 115.2024,
+      "frp": 2.27,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.74
+    },
+    {
+      "date": "2026-05-15",
+      "time": "1747",
+      "lat": -8.72096,
+      "lon": 115.20315,
+      "frp": 1.95,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.98
+    },
+    {
+      "date": "2026-05-15",
+      "time": "1809",
+      "lat": -8.71943,
+      "lon": 115.20351,
+      "frp": 2.89,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.89
+    },
+    {
+      "date": "2026-05-20",
+      "time": "1756",
+      "lat": -8.47525,
+      "lon": 115.33356,
+      "frp": 0.65,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Abuan",
+      "district": "Susut",
+      "city": "Bangli",
+      "objectId": 92398,
+      "center": [
+        115.33435714285716,
+        -8.468467857142857
+      ],
+      "distanceToCenterKm": 0.76
+    },
+    {
+      "date": "2026-05-23",
+      "time": "0553",
+      "lat": -8.08151,
+      "lon": 115.13319,
+      "frp": 3.15,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Sangsit",
+      "district": "Sawan",
+      "city": "Buleleng",
+      "objectId": 92899,
+      "center": [
+        115.13700571428573,
+        -8.092954285714285
+      ],
+      "distanceToCenterKm": 1.34
+    },
+    {
+      "date": "2026-05-21",
+      "time": "1756",
+      "lat": -8.71954,
+      "lon": 115.20483,
+      "frp": 1.25,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 1.01
+    },
+    {
+      "date": "2026-05-28",
+      "time": "1707",
+      "lat": -8.71829,
+      "lon": 115.20235,
+      "frp": 1.25,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_SNPP_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.71
+    },
+    {
+      "date": "2026-05-28",
+      "time": "1724",
+      "lat": -8.71674,
+      "lon": 115.20237,
+      "frp": 2.18,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.63
+    },
+    {
+      "date": "2026-05-29",
+      "time": "1707",
+      "lat": -8.72003,
+      "lon": 115.20438,
+      "frp": 0.97,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 1.01
+    },
+    {
+      "date": "2026-05-29",
+      "time": "1707",
+      "lat": -8.71941,
+      "lon": 115.20099,
+      "frp": 0.69,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.69
+    },
+    {
+      "date": "2026-05-29",
+      "time": "1752",
+      "lat": -8.71804,
+      "lon": 115.20275,
+      "frp": 1.43,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.73
+    },
+    {
+      "date": "2026-05-29",
+      "time": "1752",
+      "lat": -8.29525,
+      "lon": 114.28124,
+      "frp": 0.67,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "outside_boundary",
+      "village": "Di luar batas kelurahan",
+      "district": "-",
+      "city": "-",
+      "objectId": null,
+      "center": null,
+      "distanceToCenterKm": null
+    },
+    {
+      "date": "2026-05-30",
+      "time": "0542",
+      "lat": -8.54616,
+      "lon": 115.30526,
+      "frp": 1.73,
+      "confidence": "l",
+      "risk": "low",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_other_bali",
+      "village": "Buruan",
+      "district": "Blahbatuh",
+      "city": "Gianyar",
+      "objectId": 91940,
+      "center": [
+        115.30064090909092,
+        -8.544268181818182
+      ],
+      "distanceToCenterKm": 0.55
+    },
+    {
+      "date": "2026-05-30",
+      "time": "1826",
+      "lat": -8.72023,
+      "lon": 115.20099,
+      "frp": 0.89,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA20_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.77
+    },
+    {
+      "date": "2026-05-30",
+      "time": "1734",
+      "lat": -8.72117,
+      "lon": 115.20383,
+      "frp": 0.79,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 1.04
+    },
+    {
+      "date": "2026-05-31",
+      "time": "1715",
+      "lat": -8.71802,
+      "lon": 115.20116,
+      "frp": 1.17,
+      "confidence": "n",
+      "risk": "medium",
+      "source": "VIIRS_NOAA21_NRT",
+      "auditStatus": "matched_focus",
+      "village": "Pemogan",
+      "district": "Denpasar Selatan",
+      "city": "Kota Denpasar",
+      "objectId": 92893,
+      "center": [
+        115.19716578947369,
+        -8.714473684210526
+      ],
+      "distanceToCenterKm": 0.59
+    }
+  ]
+}
