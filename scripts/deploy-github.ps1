@@ -1,7 +1,7 @@
 $ErrorActionPreference = "Stop"
 
 $repoName = "bali-sampah-dashboard"
-$root = Resolve-Path (Join-Path $PSScriptRoot "..")
+$root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Set-Location -LiteralPath $root
 
 Remove-Item Env:\GH_TOKEN -ErrorAction SilentlyContinue
@@ -19,15 +19,16 @@ catch {
 }
 
 if (-not $repoExists) {
-  gh repo create $repoName --public --source . --remote origin --description "Bali hotspot audit dashboard" --push
+  gh repo create $repoName --public --description "Bali hotspot audit dashboard"
+  if ($LASTEXITCODE -ne 0) { throw "Failed to create GitHub repository." }
 }
-else {
-  $remote = git remote get-url origin 2>$null
-  if (-not $remote) {
-    git remote add origin "https://github.com/aqfiazfan/$repoName.git"
-  }
-  git push -u origin main
+
+$remote = git remote get-url origin 2>$null
+if (-not $remote) {
+  git remote add origin "https://github.com/aqfiazfan/$repoName.git"
 }
+git push -u origin main
+if ($LASTEXITCODE -ne 0) { throw "Failed to push main branch." }
 
 $envPath = Join-Path $root ".env"
 if (Test-Path -LiteralPath $envPath) {
