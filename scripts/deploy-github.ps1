@@ -24,8 +24,8 @@ if (-not $repoExists) {
   if ($LASTEXITCODE -ne 0) { throw "Failed to create GitHub repository." }
 }
 
-$remote = git remote get-url origin 2>$null
-if (-not $remote) {
+$remotes = @(git remote)
+if ($remotes -notcontains "origin") {
   git remote add origin "https://github.com/aqfiazfan/$repoName.git"
 }
 git push -u origin main
