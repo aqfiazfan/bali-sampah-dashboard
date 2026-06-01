@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$repoName = "bali-sampah-dashboard"
+$repoName = "bakarsampah-bali"
 $root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Set-Location -LiteralPath $root
 
