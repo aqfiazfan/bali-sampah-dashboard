@@ -33,6 +33,7 @@ jobs:
         run: |
           node scripts/data-utils.test.js
           node scripts/scheduler.test.js
+          node scripts/i18n.test.js
           node --check scripts/build-data.js
           node --check scripts/fetch-bali-boundaries.js
 

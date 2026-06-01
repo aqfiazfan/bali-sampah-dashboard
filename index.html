@@ -330,6 +330,40 @@
       font-size: .78rem;
     }
 
+    .topbar-meta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 3px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfb;
+    }
+
+    .lang-switch button {
+      min-width: 38px;
+      height: 30px;
+      border: 0;
+      border-radius: 6px;
+      color: var(--muted);
+      background: transparent;
+      font: inherit;
+      font-size: .75rem;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      color: white;
+      background: var(--ink);
+    }
+
     #map {
       width: 100%;
       height: 100%;
@@ -393,15 +427,15 @@
   <div class="shell">
     <aside>
       <section class="hero">
-        <h1>Ranking Kelurahan Rawan Bakar Sampah</h1>
-        <p>Badung dan Denpasar, berdasarkan hotspot NASA FIRMS yang jatuh di dalam batas kelurahan/desa resmi.</p>
+        <h1 data-i18n="heroTitle">Ranking Kelurahan Rawan Bakar Sampah</h1>
+        <p data-i18n="heroCopy">Badung dan Denpasar, berdasarkan hotspot NASA FIRMS yang jatuh di dalam batas kelurahan/desa resmi.</p>
       </section>
 
       <section class="section">
-        <h2 class="section-title">Kelurahan Paling Sering Terdeteksi</h2>
+        <h2 class="section-title" data-i18n="leaderTitle">Kelurahan Paling Sering Terdeteksi</h2>
         <div class="leader">
           <div>
-            <span>Prioritas verifikasi lapangan</span>
+            <span data-i18n="leaderEyebrow">Prioritas verifikasi lapangan</span>
             <strong id="topVillage">Memuat data...</strong>
             <p id="topMeta">Dataset sedang dibaca.</p>
           </div>
@@ -410,60 +444,60 @@
       </section>
 
       <section class="section">
-        <h2 class="section-title">Ringkasan Dataset</h2>
+        <h2 class="section-title" data-i18n="summaryTitle">Ringkasan Dataset</h2>
         <div class="stats">
           <div class="stat">
             <strong id="totalBaliHotspots">0</strong>
-            <span>Hotspot seluruh Bali</span>
+            <span data-i18n="statBali">Hotspot seluruh Bali</span>
           </div>
           <div class="stat">
             <strong id="totalFocusHotspots">0</strong>
-            <span>Hotspot fokus</span>
+            <span data-i18n="statFocus">Hotspot fokus</span>
           </div>
           <div class="stat">
             <strong id="totalVillages">0</strong>
-            <span>Kelurahan fokus</span>
+            <span data-i18n="statVillages">Kelurahan fokus</span>
           </div>
           <div class="stat">
             <strong id="totalOutsideBoundary">0</strong>
-            <span>Titik luar batas</span>
+            <span data-i18n="statOutside">Titik luar batas</span>
           </div>
           <div class="stat">
             <strong id="medianDistance">0</strong>
-            <span>Median jarak centroid</span>
+            <span data-i18n="statMedian">Median jarak centroid</span>
           </div>
           <div class="stat">
             <strong id="maxFrp">0</strong>
-            <span>FRP maksimum Bali</span>
+            <span data-i18n="statMaxFrp">FRP maksimum Bali</span>
           </div>
         </div>
         <p id="periodText" class="note">Memuat periode dataset...</p>
       </section>
 
       <section class="section">
-        <h2 class="section-title">Top Wilayah</h2>
+        <h2 class="section-title" data-i18n="topAreasTitle">Top Wilayah</h2>
         <div id="rankList" class="rank-list"></div>
       </section>
 
       <section class="section">
-        <h2 class="section-title">Audit Lokasi Hotspot</h2>
+        <h2 class="section-title" data-i18n="auditTitle">Audit Lokasi Hotspot</h2>
         <div id="auditList" class="audit-list"></div>
-        <p class="note">Audit menampilkan titik mentah Bali. Jarak centroid adalah petunjuk untuk inspeksi manual, bukan ukuran akurasi satelit.</p>
+        <p class="note" data-i18n="auditNote">Audit menampilkan titik mentah Bali. Jarak centroid adalah petunjuk untuk inspeksi manual, bukan ukuran akurasi satelit.</p>
       </section>
 
       <section class="section">
-        <h2 class="section-title">Ranking Lengkap</h2>
+        <h2 class="section-title" data-i18n="fullRankingTitle">Ranking Lengkap</h2>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>Rank</th>
-                <th>Kelurahan/Desa</th>
-                <th>Kecamatan</th>
-                <th>Kab/Kota</th>
-                <th>Deteksi</th>
+                <th data-i18n="thVillage">Kelurahan/Desa</th>
+                <th data-i18n="thDistrict">Kecamatan</th>
+                <th data-i18n="thCity">Kab/Kota</th>
+                <th data-i18n="thDetections">Deteksi</th>
                 <th>FRP total</th>
-                <th>Terakhir</th>
+                <th data-i18n="thLatest">Terakhir</th>
               </tr>
             </thead>
             <tbody id="rankingRows">
@@ -473,18 +507,24 @@
         </div>
       </section>
 
-      <p class="note">Catatan: hotspot satelit adalah indikasi anomali panas, bukan bukti penyebab api. Label "bakar sampah" harus diverifikasi dengan inspeksi lapangan.</p>
+      <p class="note" data-i18n="disclaimer">Catatan: hotspot satelit adalah indikasi anomali panas, bukan bukti penyebab api. Label "bakar sampah" harus diverifikasi dengan inspeksi lapangan.</p>
     </aside>
 
     <main>
       <div class="topbar">
         <div>
-          <strong>Peta intensitas per kelurahan/desa</strong>
+          <strong data-i18n="mapTitle">Peta intensitas per kelurahan/desa</strong>
           <span id="updatedText">Memuat pembaruan...</span>
         </div>
-        <div>
-          <strong>NASA FIRMS + BIG</strong>
-          <span>data publik siap tampil</span>
+        <div class="topbar-meta">
+          <div>
+            <strong>NASA FIRMS + BIG</strong>
+            <span data-i18n="publicData">data publik siap tampil</span>
+          </div>
+          <div class="lang-switch" aria-label="Language">
+            <button id="langId" type="button" class="active" onclick="setLanguage('id')">ID</button>
+            <button id="langEn" type="button" onclick="setLanguage('en')">EN</button>
+          </div>
         </div>
       </div>
       <div id="map"></div>
@@ -492,6 +532,115 @@
   </div>
 
   <script>
+    const I18N = {
+      id: {
+        title: 'Ranking Kelurahan Rawan Bakar Sampah Badung-Denpasar',
+        heroTitle: 'Ranking Kelurahan Rawan Bakar Sampah',
+        heroCopy: 'Badung dan Denpasar, berdasarkan hotspot NASA FIRMS yang jatuh di dalam batas kelurahan/desa resmi.',
+        leaderTitle: 'Kelurahan Paling Sering Terdeteksi',
+        leaderEyebrow: 'Prioritas verifikasi lapangan',
+        loadingData: 'Memuat data...',
+        readingDataset: 'Dataset sedang dibaca.',
+        noHotspots: 'Tidak ada hotspot',
+        noDetections: 'Belum ada kelurahan/desa yang terdeteksi pada periode ini.',
+        summaryTitle: 'Ringkasan Dataset',
+        statBali: 'Hotspot seluruh Bali',
+        statFocus: 'Hotspot fokus',
+        statVillages: 'Kelurahan fokus',
+        statOutside: 'Titik luar batas',
+        statMedian: 'Median jarak centroid',
+        statMaxFrp: 'FRP maksimum Bali',
+        periodText: 'Periode {start} sampai {end}. Sumber: {sources}.',
+        updatedText: 'Terakhir diperbarui {date}',
+        topAreasTitle: 'Top Wilayah',
+        latest: 'terakhir',
+        noAreas: 'Tidak ada wilayah terdeteksi.',
+        auditTitle: 'Audit Lokasi Hotspot',
+        auditNote: 'Audit menampilkan titik mentah Bali. Jarak centroid adalah petunjuk untuk inspeksi manual, bukan ukuran akurasi satelit.',
+        auditDistance: 'jarak',
+        noAudit: 'Tidak ada titik audit.',
+        fullRankingTitle: 'Ranking Lengkap',
+        thVillage: 'Kelurahan/Desa',
+        thDistrict: 'Kecamatan',
+        thCity: 'Kab/Kota',
+        thDetections: 'Deteksi',
+        thLatest: 'Terakhir',
+        disclaimer: 'Catatan: hotspot satelit adalah indikasi anomali panas, bukan bukti penyebab api. Label "bakar sampah" harus diverifikasi dengan inspeksi lapangan.',
+        mapTitle: 'Peta intensitas per kelurahan/desa',
+        publicData: 'data publik siap tampil',
+        dataFailed: 'Data gagal dimuat',
+        dataFailedHint: 'Pastikan file data tersedia di folder data/.',
+        status: 'Status',
+        coordinates: 'Koordinat',
+        date: 'Tanggal',
+        source: 'Sumber',
+        district: 'Kecamatan',
+        city: 'Kab/Kota',
+        detections: 'Deteksi',
+        utcTime: 'Waktu UTC',
+        centroidDistance: 'Jarak centroid',
+        focus: 'Fokus',
+        bali: 'Bali',
+        outside: 'Luar',
+        outsideVillage: 'Di luar batas kelurahan'
+      },
+      en: {
+        title: 'Waste Burning Hotspot Risk Ranking for Badung-Denpasar',
+        heroTitle: 'Waste Burning Hotspot Risk Ranking',
+        heroCopy: 'Badung and Denpasar, based on NASA FIRMS hotspots that fall inside official village boundaries.',
+        leaderTitle: 'Most Frequently Detected Village',
+        leaderEyebrow: 'Field verification priority',
+        loadingData: 'Loading data...',
+        readingDataset: 'Reading dataset.',
+        noHotspots: 'No hotspots',
+        noDetections: 'No village has been detected in this period.',
+        summaryTitle: 'Dataset Summary',
+        statBali: 'All-Bali hotspots',
+        statFocus: 'Focus-area hotspots',
+        statVillages: 'Focus villages',
+        statOutside: 'Outside-boundary points',
+        statMedian: 'Median centroid distance',
+        statMaxFrp: 'Maximum Bali FRP',
+        periodText: 'Period {start} to {end}. Sources: {sources}.',
+        updatedText: 'Last updated {date}',
+        topAreasTitle: 'Top Areas',
+        latest: 'latest',
+        noAreas: 'No detected areas.',
+        auditTitle: 'Hotspot Location Audit',
+        auditNote: 'The audit shows raw Bali points. Centroid distance is a manual-inspection clue, not a satellite-accuracy measure.',
+        auditDistance: 'distance',
+        noAudit: 'No audit points.',
+        fullRankingTitle: 'Full Ranking',
+        thVillage: 'Village',
+        thDistrict: 'District',
+        thCity: 'Regency/City',
+        thDetections: 'Detections',
+        thLatest: 'Latest',
+        disclaimer: 'Note: satellite hotspots indicate thermal anomalies, not proof of fire cause. The "waste burning" label requires field verification.',
+        mapTitle: 'Intensity map by village',
+        publicData: 'public data ready',
+        dataFailed: 'Data failed to load',
+        dataFailedHint: 'Make sure data files are available in the data/ folder.',
+        status: 'Status',
+        coordinates: 'Coordinates',
+        date: 'Date',
+        source: 'Source',
+        district: 'District',
+        city: 'Regency/City',
+        detections: 'Detections',
+        utcTime: 'UTC time',
+        centroidDistance: 'Centroid distance',
+        focus: 'Focus',
+        bali: 'Bali',
+        outside: 'Outside',
+        outsideVillage: 'Outside village boundary'
+      }
+    };
+
+    let currentLanguage = localStorage.getItem('dashboardLanguage') || 'id';
+    let currentData = null;
+    let currentBoundaries = null;
+
     const els = {
       topVillage: document.querySelector('#topVillage'),
       topMeta: document.querySelector('#topMeta'),
@@ -507,7 +656,9 @@
       rankList: document.querySelector('#rankList'),
       auditList: document.querySelector('#auditList'),
       rankingRows: document.querySelector('#rankingRows'),
-      updatedText: document.querySelector('#updatedText')
+      updatedText: document.querySelector('#updatedText'),
+      langId: document.querySelector('#langId'),
+      langEn: document.querySelector('#langEn')
     };
 
     const map = L.map('map', { zoomControl: true }).fitBounds([[-8.95, 114.25], [-8.05, 115.75]]);
@@ -521,13 +672,17 @@
     let auditLayer;
 
     loadLocalData().then(([data, boundaries]) => {
+      currentData = data;
+      currentBoundaries = boundaries;
+      applyLanguage();
       renderDashboard(data);
       renderMap(data, boundaries);
     }).catch(error => {
       console.error(error);
-      els.topVillage.textContent = 'Data gagal dimuat';
-      els.topMeta.textContent = 'Pastikan file data tersedia di folder data/.';
-      els.rankingRows.innerHTML = '<tr><td colspan="7">Data gagal dimuat.</td></tr>';
+      applyLanguage();
+      els.topVillage.textContent = t('dataFailed');
+      els.topMeta.textContent = t('dataFailedHint');
+      els.rankingRows.innerHTML = `<tr><td colspan="7">${t('dataFailed')}</td></tr>`;
     });
 
     function loadLocalData() {
@@ -536,8 +691,32 @@
       }
       return Promise.all([
         fetch('data/dashboard-data.json').then(response => response.json()),
-        fetch('data/kelurahan-badung-denpasar.geojson').then(response => response.json())
+        fetch('data/kelurahan-bali.geojson').then(response => response.json())
       ]);
+    }
+
+    function t(key) {
+      return I18N[currentLanguage][key] || I18N.id[key] || key;
+    }
+
+    function setLanguage(language) {
+      currentLanguage = language === 'en' ? 'en' : 'id';
+      localStorage.setItem('dashboardLanguage', currentLanguage);
+      applyLanguage();
+      if (currentData) renderDashboard(currentData);
+      if (currentData && currentBoundaries) renderMap(currentData, currentBoundaries);
+    }
+
+    function applyLanguage() {
+      document.documentElement.lang = currentLanguage;
+      document.title = t('title');
+      document.querySelectorAll('[data-i18n]').forEach(node => {
+        node.textContent = t(node.dataset.i18n);
+      });
+      els.langId.classList.toggle('active', currentLanguage === 'id');
+      els.langEn.classList.toggle('active', currentLanguage === 'en');
+      els.langId.setAttribute('aria-pressed', currentLanguage === 'id' ? 'true' : 'false');
+      els.langEn.setAttribute('aria-pressed', currentLanguage === 'en' ? 'true' : 'false');
     }
 
     function renderDashboard(data) {
@@ -548,8 +727,8 @@
         els.topMeta.textContent = `${top.district}, ${top.city} | ${formatDate(top.latest.date)} | FRP total ${formatNumber(top.frp)}`;
         els.topScore.textContent = top.count;
       } else {
-        els.topVillage.textContent = 'Tidak ada hotspot';
-        els.topMeta.textContent = 'Belum ada kelurahan/desa yang terdeteksi pada periode ini.';
+        els.topVillage.textContent = t('noHotspots');
+        els.topMeta.textContent = t('noDetections');
         els.topScore.textContent = '0';
       }
 
@@ -559,19 +738,22 @@
       els.totalOutsideBoundary.textContent = summary.totalOutsideBoundary ?? 0;
       els.medianDistance.textContent = summary.medianDistanceToCenterKm == null ? '-' : `${formatNumber(summary.medianDistanceToCenterKm)} km`;
       els.maxFrp.textContent = formatNumber(summary.maxFrp);
-      els.periodText.textContent = `Periode ${formatDate(summary.startDate)} sampai ${formatDate(summary.endDate)}. Sumber: ${summary.sources.join(', ')}.`;
-      els.updatedText.textContent = `Terakhir diperbarui ${new Date(summary.generatedAt).toLocaleString('id-ID')}`;
+      els.periodText.textContent = t('periodText')
+        .replace('{start}', formatDate(summary.startDate))
+        .replace('{end}', formatDate(summary.endDate))
+        .replace('{sources}', summary.sources.join(', '));
+      els.updatedText.textContent = t('updatedText').replace('{date}', formatDateTime(summary.generatedAt));
 
       els.rankList.innerHTML = ranking.slice(0, 5).map((item, index) => `
         <article class="rank-card" data-objectid="${item.objectId}">
           <div class="rank-no">${index + 1}</div>
           <div>
-            <strong>${escapeHtml(item.village)}</strong>
-            <span>${escapeHtml(item.district)}, ${escapeHtml(item.city)} | terakhir ${formatDate(item.latest.date)}</span>
+            <strong>${escapeHtml(displayVillage(item.village))}</strong>
+            <span>${escapeHtml(item.district)}, ${escapeHtml(item.city)} | ${t('latest')} ${formatDate(item.latest.date)}</span>
           </div>
           <div class="rank-count">${item.count}</div>
         </article>
-      `).join('') || '<p class="note">Tidak ada wilayah terdeteksi.</p>';
+      `).join('') || `<p class="note">${t('noAreas')}</p>`;
 
       els.rankingRows.innerHTML = ranking.map((item, index) => `
         <tr data-objectid="${item.objectId}">
@@ -583,7 +765,7 @@
           <td>${formatNumber(item.frp)}</td>
           <td>${formatDate(item.latest.date)} ${formatTime(item.latest.time)}</td>
         </tr>
-      `).join('') || '<tr><td colspan="7">Tidak ada wilayah terdeteksi.</td></tr>';
+      `).join('') || `<tr><td colspan="7">${t('noAreas')}</td></tr>`;
 
       document.querySelectorAll('[data-objectid]').forEach(row => {
         row.addEventListener('click', () => focusVillage(Number(row.dataset.objectid)));
@@ -599,11 +781,11 @@
           <div>
             <strong>${escapeHtml(item.village)}</strong>
             <span>${escapeHtml(item.district)}, ${escapeHtml(item.city)} | ${formatDate(item.date)} ${formatTime(item.time)}</span>
-            <span>${formatCoord(item.lat)}, ${formatCoord(item.lon)} | FRP ${formatNumber(item.frp)} | ${escapeHtml(item.source)} | jarak ${formatDistance(item.distanceToCenterKm)}</span>
+            <span>${formatCoord(item.lat)}, ${formatCoord(item.lon)} | FRP ${formatNumber(item.frp)} | ${escapeHtml(item.source)} | ${t('auditDistance')} ${formatDistance(item.distanceToCenterKm)}</span>
           </div>
           <div class="badge ${badgeClass(item.auditStatus)}">${auditLabel(item.auditStatus)}</div>
         </article>
-      `).join('') || '<p class="note">Tidak ada titik audit.</p>';
+      `).join('') || `<p class="note">${t('noAudit')}</p>`;
 
       document.querySelectorAll('[data-audit-index]').forEach(row => {
         row.addEventListener('click', () => {
@@ -614,6 +796,10 @@
     }
 
     function renderMap(data, boundaries) {
+      if (villageLayer) villageLayer.remove();
+      if (hotspotLayer) hotspotLayer.remove();
+      if (auditLayer) auditLayer.remove();
+
       const rankById = new Map(data.ranking.map((item, index) => [Number(item.objectId), { ...item, rank: index + 1 }]));
       const maxCount = Math.max(1, ...data.ranking.map(item => item.count));
 
@@ -632,9 +818,9 @@
           const props = feature.properties;
           layer.bindPopup(`
             <p class="popup-title">${escapeHtml(props.WADMKD)}</p>
-            <div class="popup-row"><span>Kecamatan</span><strong>${escapeHtml(props.WADMKC)}</strong></div>
-            <div class="popup-row"><span>Kab/Kota</span><strong>${escapeHtml(props.WADMKK)}</strong></div>
-            <div class="popup-row"><span>Deteksi</span><strong>${stat ? stat.count : 0}</strong></div>
+            <div class="popup-row"><span>${t('district')}</span><strong>${escapeHtml(props.WADMKC)}</strong></div>
+            <div class="popup-row"><span>${t('city')}</span><strong>${escapeHtml(props.WADMKK)}</strong></div>
+            <div class="popup-row"><span>${t('detections')}</span><strong>${stat ? stat.count : 0}</strong></div>
             <div class="popup-row"><span>Rank</span><strong>${stat ? stat.rank : '-'}</strong></div>
           `);
         }
@@ -650,10 +836,10 @@
           fillOpacity: .86
         }).bindPopup(`
           <p class="popup-title">${escapeHtml(point.village)}</p>
-          <div class="popup-row"><span>Tanggal</span><strong>${formatDate(point.date)}</strong></div>
-          <div class="popup-row"><span>Waktu UTC</span><strong>${formatTime(point.time)}</strong></div>
+          <div class="popup-row"><span>${t('date')}</span><strong>${formatDate(point.date)}</strong></div>
+          <div class="popup-row"><span>${t('utcTime')}</span><strong>${formatTime(point.time)}</strong></div>
           <div class="popup-row"><span>FRP</span><strong>${formatNumber(point.frp)}</strong></div>
-          <div class="popup-row"><span>Sumber</span><strong>${escapeHtml(point.source)}</strong></div>
+          <div class="popup-row"><span>${t('source')}</span><strong>${escapeHtml(point.source)}</strong></div>
         `).addTo(hotspotLayer);
       });
 
@@ -666,12 +852,12 @@
           fillColor: auditColor(point.auditStatus),
           fillOpacity: point.auditStatus === 'matched_focus' ? .88 : .62
         }).bindPopup(`
-          <p class="popup-title">${escapeHtml(point.village)}</p>
-          <div class="popup-row"><span>Status</span><strong>${auditLabel(point.auditStatus)}</strong></div>
-          <div class="popup-row"><span>Koordinat</span><strong>${formatCoord(point.lat)}, ${formatCoord(point.lon)}</strong></div>
-          <div class="popup-row"><span>Tanggal</span><strong>${formatDate(point.date)} ${formatTime(point.time)}</strong></div>
+          <p class="popup-title">${escapeHtml(displayVillage(point.village))}</p>
+          <div class="popup-row"><span>${t('status')}</span><strong>${auditLabel(point.auditStatus)}</strong></div>
+          <div class="popup-row"><span>${t('coordinates')}</span><strong>${formatCoord(point.lat)}, ${formatCoord(point.lon)}</strong></div>
+          <div class="popup-row"><span>${t('date')}</span><strong>${formatDate(point.date)} ${formatTime(point.time)}</strong></div>
           <div class="popup-row"><span>FRP</span><strong>${formatNumber(point.frp)}</strong></div>
-          <div class="popup-row"><span>Jarak centroid</span><strong>${formatDistance(point.distanceToCenterKm)}</strong></div>
+          <div class="popup-row"><span>${t('centroidDistance')}</span><strong>${formatDistance(point.distanceToCenterKm)}</strong></div>
         `).addTo(auditLayer);
       });
 
@@ -716,9 +902,9 @@
     }
 
     function auditLabel(status) {
-      if (status === 'matched_focus') return 'Fokus';
-      if (status === 'matched_other_bali') return 'Bali';
-      return 'Luar';
+      if (status === 'matched_focus') return t('focus');
+      if (status === 'matched_other_bali') return t('bali');
+      return t('outside');
     }
 
     function badgeClass(status) {
@@ -729,7 +915,11 @@
 
     function formatDate(value) {
       if (!value) return '-';
-      return new Date(`${value}T00:00:00`).toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric' });
+      return new Date(`${value}T00:00:00`).toLocaleDateString(currentLanguage === 'en' ? 'en-US' : 'id-ID', { day: '2-digit', month: 'short', year: 'numeric' });
+    }
+
+    function formatDateTime(value) {
+      return new Date(value).toLocaleString(currentLanguage === 'en' ? 'en-US' : 'id-ID');
     }
 
     function formatTime(value) {
@@ -747,6 +937,10 @@
 
     function formatCoord(value) {
       return Number(value || 0).toLocaleString('id-ID', { maximumFractionDigits: 5 });
+    }
+
+    function displayVillage(value) {
+      return value === I18N.id.outsideVillage ? t('outsideVillage') : value;
     }
 
     function escapeHtml(value) {
