@@ -5,6 +5,7 @@ $root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 Set-Location -LiteralPath $root
 
 Remove-Item Env:\GH_TOKEN -ErrorAction SilentlyContinue
+git config --global --add safe.directory $root
 
 $status = gh auth status 2>&1
 Write-Host $status
